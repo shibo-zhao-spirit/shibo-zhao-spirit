@@ -1,16 +1,32 @@
-## Hi there 👋
+# 赵世博
+
+河南师范大学软件工程专业 2028 届学生，寻找 **Java 后端实习**，同时关注 Agent 应用开发。
+
+每周可实习 5 天 · 可实习约 3 个月 · 意向城市：郑州 / 杭州 / 南京
+
+## 技术栈
+
+- **后端**：Java、Spring Boot
+- **数据与中间件**：MySQL、Redis、RabbitMQ
+- **前端与部署**：Vue、Docker
+
+## 正在学习 / 关注
+
+- **后端**：MySQL 索引与事务、Redis 缓存一致性、RabbitMQ 消息可靠性
+- **Agent 应用**：在 Java 后端中接入大模型 API、工具调用（Function Calling）
 
 <!--
-**shibo-zhao-spirit/shibo-zhao-spirit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+项目区：有能跑起来的项目后，删掉注释符号和这行说明。
 
-Here are some ideas to get you started:
+## 项目
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### [项目名](仓库链接)
+一句话说明它解决什么问题。
+- 技术：
+- 我负责：
+- 已实现（只写实际跑通过的）：
 -->
+
+## 联系方式
+
+- 邮箱：1753816305@qq.com
